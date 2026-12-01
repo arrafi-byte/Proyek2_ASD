@@ -9,6 +9,9 @@ public class LinkedList {
     public boolean isEmpty(){
         return size==0;
     }
+    public Node getHead(){
+        return head;
+    }
     public void addLast(MataKuliah data){
         Node baru = new Node(data);
         if(isEmpty()){
@@ -38,8 +41,10 @@ public class LinkedList {
             head=head.next;
             size--;
             return hapus;
+        }else{
+            tail=null;
+            return null;
         }
-        return null;
     }
 
     public boolean contains(MataKuliah data) {
